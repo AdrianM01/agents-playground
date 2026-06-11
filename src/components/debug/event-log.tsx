@@ -42,6 +42,22 @@ const TYPE_FILTER_STYLE: Record<
     background: "rgba(148, 163, 184, 0.16)",
     color: "#94A3B8",
   },
+  amdPrediction: {
+    background: "rgba(244, 63, 94, 0.16)",
+    color: "#FB7185",
+  },
+  eotPrediction: {
+    background: "rgba(20, 184, 166, 0.16)",
+    color: "#2DD4BF",
+  },
+  functionToolsStarted: {
+    background: "rgba(99, 102, 241, 0.16)",
+    color: "#818CF8",
+  },
+  debugMessage: {
+    background: "rgba(113, 113, 122, 0.16)",
+    color: "#A1A1AA",
+  },
 };
 
 const CONTROL_BUTTON_CLASS =

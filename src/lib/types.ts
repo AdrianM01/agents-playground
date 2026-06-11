@@ -48,6 +48,10 @@ export const ALL_SESSION_EVENT_TYPES: SessionEventType[] = [
   "error",
   "overlappingSpeech",
   "sessionUsageUpdated",
+  "amdPrediction",
+  "eotPrediction",
+  "functionToolsStarted",
+  "debugMessage",
 ];
 
 export function timestampToSeconds(ts: Timestamp | undefined): number {
@@ -86,6 +90,10 @@ const EVENT_TYPE_LABELS: Record<SessionEventType, string> = {
   error: "error",
   overlappingSpeech: "overlapping speech",
   sessionUsageUpdated: "session usage updated",
+  amdPrediction: "amd prediction",
+  eotPrediction: "eot prediction",
+  functionToolsStarted: "function tools started",
+  debugMessage: "debug message",
 };
 
 export function eventTypeLabel(eventCase: SessionEventType): string {
